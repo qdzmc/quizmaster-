@@ -1,0 +1,6 @@
+{
+  "name": "考试报名与座位编排系统",
+  "description": "提供学生在线注册报名、免冠头像上传、自定义准考证打印。后台管理端支持多次考务实例编撰、学科时间及须知配制、物理考场限制、考位一键自动编排，以及成绩导入发布与防伪防篡合格证自定义打印颁发的全闭环考务系统。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
